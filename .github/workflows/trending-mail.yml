@@ -1,0 +1,46 @@
+name: GitHub Trending Mail Ajanı
+
+on:
+  schedule:
+    # Türkiye saati (UTC+3) ile 00:30 = UTC 21:30
+    - cron: "30 21 * * *"
+  workflow_dispatch: {} # Manuel test için elle de tetiklenebilir
+
+permissions:
+  contents: write  # seen_repos.json'ı commit'leyip push'layabilmek için
+
+jobs:
+  send-trending-mail:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repoyu çek
+        uses: actions/checkout@v6.0.3
+
+      - name: Python kur
+        uses: actions/setup-python@v6.2.0
+        with:
+          python-version: "3.12"
+
+      - name: Bağımlılıkları yükle
+        run: pip install -r requirements.txt
+
+      - name: Trending raporunu gönder
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python trending_agent.py
+
+      - name: Görülen repo kaydını güncelle
+        run: |
+          git add seen_repos.json
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok, commit atlanıyor."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: seen_repos.json güncelle"
+            git push
+          fi
