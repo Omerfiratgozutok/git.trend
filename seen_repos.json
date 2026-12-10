@@ -1,23 +1,23 @@
 {
-  "alishahryar1/free-claude-code": "2026-12-06",
   "bittersecurity/decepticon": "2026-12-10",
   "elastic/elasticsearch": "2026-12-09",
   "ethanplusai/sellbird": "2026-12-10",
   "fluxcd/flux2": "2026-12-09",
-  "ggml-org/llama.cpp": "2026-12-06",
+  "forcedotcom/sf-skills": "2026-12-11",
   "helm/helm": "2026-12-09",
   "hindsightai/hindsight": "2026-12-10",
   "jesdga95/basalt": "2026-12-07",
-  "jundot/omlx": "2026-12-06",
   "langbot-app/langbot": "2026-12-10",
   "lukasz-madon/awesome-remote-job": "2026-12-07",
   "magnitudedev/magnitude": "2026-12-07",
-  "niko1221/strata": "2026-12-06",
+  "minimax-ai/minimax-code": "2026-12-11",
   "nodejs/node": "2026-12-09",
+  "nousresearch/hermes-agent": "2026-12-11",
   "prettier/prettier": "2026-12-09",
   "purpledoubled/locally-uncensored": "2026-12-10",
   "rancher/rancher": "2026-12-10",
   "rindig/icm-architect": "2026-12-07",
   "rohitg00/ai-engineering-from-scratch": "2026-12-09",
-  "unslothai/unsloth": "2026-12-06"
+  "xiaomingx/ai-money-maker-handbook": "2026-12-11",
+  "zed-industries/gpui": "2026-12-11"
 }
