@@ -1,5 +1,7 @@
 {
+  "baarai/artex": "2026-12-13",
   "bittersecurity/decepticon": "2026-12-10",
+  "copilotkit/openbot": "2026-12-13",
   "elastic/elasticsearch": "2026-12-09",
   "ethanplusai/sellbird": "2026-12-10",
   "fluxcd/flux2": "2026-12-09",
@@ -12,6 +14,7 @@
   "minimax-ai/minimax-code": "2026-12-11",
   "nodejs/node": "2026-12-09",
   "nousresearch/hermes-agent": "2026-12-11",
+  "pathofbuildingcommunity/pathofbuilding-poe2": "2026-12-13",
   "prettier/prettier": "2026-12-09",
   "purpledoubled/locally-uncensored": "2026-12-10",
   "rancher/rancher": "2026-12-10",
