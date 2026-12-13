@@ -1,122 +1,134 @@
 {
   "abhinavxd/libredesk": {
-    "best_daily_gain": 169,
+    "best_daily_gain": 247,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
     "full_name": "abhinavxd/libredesk",
     "language": "Go",
-    "stars": "3,936"
+    "stars": "4,109"
   },
   "alexsjones/llmfit": {
     "best_daily_gain": 193,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "full_name": "AlexsJones/llmfit",
     "language": "Rust",
-    "stars": "40,052"
+    "stars": "40,135"
   },
   "antoniaci/blackbird": {
     "best_daily_gain": 61,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "An OSINT tool to search for accounts by username and email in social networks.",
     "full_name": "antoniaci/blackbird",
     "language": "Python",
-    "stars": "10,649"
+    "stars": "10,790"
   },
   "cloudflare/security-audit-skill": {
     "best_daily_gain": 835,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "full_name": "cloudflare/security-audit-skill",
     "language": "JavaScript",
-    "stars": "86,751"
+    "stars": "86,941"
   },
   "dietrichgebert/ponytail": {
     "best_daily_gain": 1323,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "full_name": "DietrichGebert/ponytail",
     "language": "JavaScript",
-    "stars": "211,451"
+    "stars": "211,801"
   },
   "keygraphhq/shannon": {
     "best_daily_gain": 78,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "full_name": "KeygraphHQ/shannon",
     "language": "TypeScript",
-    "stars": "53,195"
+    "stars": "53,332"
   },
   "koala73/worldmonitor": {
     "best_daily_gain": 606,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "full_name": "koala73/worldmonitor",
     "language": "TypeScript",
-    "stars": "93,909"
+    "stars": "94,084"
   },
   "mervinpraison/praisonai": {
     "best_daily_gain": 27,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
     "full_name": "MervinPraison/PraisonAI",
     "language": "Python",
-    "stars": "10,189"
+    "stars": "10,254"
   },
   "mksglu/context-mode": {
     "best_daily_gain": 1067,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "full_name": "mksglu/context-mode",
     "language": "JavaScript",
-    "stars": "38,606"
+    "stars": "38,923"
   },
   "nousresearch/hermes-agent": {
     "best_daily_gain": 579,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "The agent that grows with you",
     "full_name": "NousResearch/hermes-agent",
     "language": "Python",
-    "stars": "271,468"
+    "stars": "271,600"
   },
   "shiyu-coder/kronos": {
     "best_daily_gain": 65,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "Kronos: A Foundation Model for the Language of Financial Markets",
     "full_name": "shiyu-coder/Kronos",
     "language": "Python",
-    "stars": "48,933"
+    "stars": "49,030"
   },
   "twobirdsfly/hentai-park": {
     "best_daily_gain": 1651,
     "days": [
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "full_name": "twobirdsfly/Hentai-Park",
     "language": "TypeScript",
-    "stars": "11,199"
+    "stars": "11,513"
   }
 }
