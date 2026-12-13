@@ -1,6 +1,6 @@
 # 🔥 GitHub Trending Mail Ajanı
 
-Her gün Türkiye saatiyle **00:30**'da GitHub'ın trending (popüler) repolarını **günlük / haftalık / aylık** olarak çeker ve belirlediğin adrese HTML formatında mail atar. Repoyu fork'layıp kendi secret'larını eklemen yeterli; sunucu gerekmez, GitHub Actions üzerinde çalışır.
+Her gece Türkiye saatiyle **00:30**'da GitHub'ın günlük trend repolarını sessizce biriktirir; **her pazar 10:00**'da haftanın tüm trend repolarını tek listede (**Bu Haftanın Popüler Repoları**) belirlediğin adrese HTML formatında mail atar. Önceki maillerde gelmiş repolar tekrar gelmez. Repoyu fork'layıp kendi secret'larını eklemen yeterli; sunucu gerekmez, GitHub Actions üzerinde çalışır.
 
 Mailde her repo için şunlar yer alır:
 
@@ -24,7 +24,7 @@ Normal Gmail şifresi SMTP'de çalışmaz; "uygulama şifresi" gerekir.
 
 Sağ üstteki **Fork** ile repoyu kendi hesabına kopyala. Fork'ta **Actions** sekmesine girip workflow'ları etkinleştir (fork'larda varsayılan olarak kapalıdır).
 
-İstersen `seen_repos.json` içeriğini `{}` yaparak sıfırdan başlayabilirsin.
+İstersen `weekly_pool.json` (haftalık havuz) ve `sent_repos.json` (gönderilmiş repolar) içeriğini `{}` yaparak sıfırdan başlayabilirsin.
 
 ### 3. Secrets ekle
 
@@ -40,19 +40,20 @@ Repo sayfasında: **Settings → Secrets and variables → Actions → New repos
 
 ### 4. Test et
 
-Repo sayfasında **Actions → GitHub Trending Mail Ajanı → Run workflow** ile elle tetikleyip maili hemen test edebilirsin. Sonrasında her gece 00:30'da (TR saati) otomatik çalışır.
+Repo sayfasında **Actions → GitHub Trending Mail Ajanı → Run workflow** ile elle tetikleyebilirsin: `mode` = `send` maili hemen gönderir, `collect` sadece havuza ekler. Sonrasında her gece 00:30'da toplar, her pazar 10:00'da (TR saati) mail atar.
 
 ## Yerel test (mail göndermeden)
 
 ```bash
 pip install -r requirements.txt
-python trending_agent.py --dry-run   # preview.html oluşturur
+python trending_agent.py collect         # günlük trendleri havuza ekler
+python trending_agent.py send --dry-run  # preview.html oluşturur, mail atmaz
 ```
 
 ## Ayarlar
 
-- Her periyottan kaç repo geleceğini değiştirmek için workflow'a `REPO_LIMIT` ortam değişkeni ekle (varsayılan: 10).
-- Saat değiştirmek için `trending-mail.yml` içindeki cron'u düzenle. GitHub Actions **UTC** kullanır; TR saati = UTC+3 (örn. 00:30 TR → `30 21 * * *`).
+- Trend sayfasından kaç repo alınacağını değiştirmek için workflow'a `REPO_LIMIT` ortam değişkeni ekle (varsayılan: 25, sayfanın tamamı).
+- Saat değiştirmek için `trending-mail.yml` içindeki cron'u düzenle. GitHub Actions **UTC** kullanır; TR saati = UTC+3 (örn. 00:30 TR → `30 21 * * *`, pazar 10:00 TR → `0 7 * * 0`). Pazar cron'unu değiştirirsen workflow'daki `MODE` satırını da güncelle.
 
 ## Not
 

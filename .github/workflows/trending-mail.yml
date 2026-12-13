@@ -2,9 +2,22 @@ name: GitHub Trending Mail Ajanı
 
 on:
   schedule:
-    # Türkiye saati (UTC+3) ile 00:30 = UTC 21:30
+    # Her gece TR 00:30 (UTC 21:30): günlük trendleri havuza topla, mail atma
     - cron: "30 21 * * *"
-  workflow_dispatch: {} # Manuel test için elle de tetiklenebilir
+    # Her pazar TR 10:00 (UTC 07:00): haftalık özeti mail at
+    - cron: "0 7 * * 0"
+  workflow_dispatch: # Manuel test için elle de tetiklenebilir
+    inputs:
+      mode:
+        description: "collect = havuza ekle, send = haftalık maili şimdi gönder"
+        type: choice
+        options: [collect, send]
+        default: collect
+
+# Toplama ve gönderim aynı anda çalışıp JSON dosyalarında çakışmasın
+concurrency:
+  group: trending-mail
+  cancel-in-progress: false
 
 permissions:
   contents: write  # seen_repos.json'ı commit'leyip push'layabilmek için
@@ -24,23 +37,26 @@ jobs:
       - name: Bağımlılıkları yükle
         run: pip install -r requirements.txt
 
-      - name: Trending raporunu gönder
+      - name: Trendleri topla / haftalık raporu gönder
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: python trending_agent.py
+          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '0 7 * * 0' && 'send' || 'collect') }}
+        run: python trending_agent.py "$MODE"
 
-      - name: Görülen repo kaydını güncelle
+      - name: Havuz ve gönderilenler kaydını güncelle
+        if: always() # gönderim hata verse de o günün toplanan verisi kaybolmasın
         run: |
-          git add seen_repos.json
+          git add weekly_pool.json sent_repos.json
           if git diff --cached --quiet; then
             echo "Değişiklik yok, commit atlanıyor."
           else
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git commit -m "chore: seen_repos.json güncelle"
+            git commit -m "chore: trend havuzunu güncelle"
+            git pull --rebase
             git push
           fi

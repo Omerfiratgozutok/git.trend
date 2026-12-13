@@ -2,10 +2,18 @@
 """
 GitHub Trending Mail Ajanı
 ---------------------------
-Her gün GitHub'ın trending (popüler) repolarını günlük / haftalık / aylık
-olarak çeker, açıklamaları Türkçe'ye çevirir; lisans, star, arşiv durumu,
-fork/issue sayısı, yeni repo rozeti ve bugünkü yıldız artışıyla birlikte
-HTML formatında e-posta gönderir.
+İki modda çalışır:
+  collect : (her gece) GitHub'ın günlük trend repolarını "weekly_pool.json"
+            dosyasında biriktirir, mail atmaz.
+  send    : (pazar 10:00) bugünün günlük + haftalık trendlerini de havuza
+            ekler; havuzdaki tüm repoları tek bölümde ("Bu Haftanın Popüler
+            Repoları") açıklaması Türkçe'ye çevrilmiş, lisans, star, arşiv
+            durumu, fork/issue sayısı, yeni repo rozeti ve yıldız artışıyla
+            birlikte HTML e-posta olarak gönderir. Daha önce mailde gelmiş
+            ("sent_repos.json") veya starlanmış repolar listeye girmez.
+            Mail gidince havuz boşaltılır.
+
+Kullanım: python trending_agent.py collect | send [--dry-run]
 
 Gerekli ortam değişkenleri:
   GMAIL_USER          : Gönderen Gmail adresi
@@ -15,14 +23,13 @@ Gerekli ortam değişkenleri:
   GITHUB_USERNAME     : (Opsiyonel) Starladığı repoları raporda tekrar
                         göstermemek için kullanılan GitHub kullanıcı adı
                         (boşsa star filtresi atlanır)
-  REPO_LIMIT          : (Opsiyonel) Her periyot için repo sayısı (varsayılan: 10)
-  SEEN_REPOS_TTL_DAYS : (Opsiyonel) Starlanmamış ama daha önce gösterilmiş
-                        bir repo kaç gün rapora tekrar girmesin (varsayılan: 5)
+  REPO_LIMIT          : (Opsiyonel) Trend sayfasından alınacak repo sayısı
+                        (varsayılan: 25, sayfanın tamamı)
   NEW_REPO_DAYS       : (Opsiyonel) Repo kaç günden gençse "Yeni repo"
                         rozeti alsın (varsayılan: 30)
 
-Not: Görülen repoları hatırlamak için repo köküne "seen_repos.json" yazılır;
-bu dosyayı güncel tutmak için workflow, her çalıştırmadan sonra değişikliği
+Not: "weekly_pool.json" ve "sent_repos.json" repo köküne yazılır; bunları
+güncel tutmak için workflow, her çalıştırmadan sonra değişikliği
 commit'leyip push'lar (bkz. .github/workflows/trending-mail.yml).
 """
 
@@ -49,9 +56,9 @@ except ImportError:
 HEADERS = {"User-Agent": "Mozilla/5.0 (trending-mail-agent)"}
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 GITHUB_USERNAME = os.environ.get("GITHUB_USERNAME", "")
-REPO_LIMIT = int(os.environ.get("REPO_LIMIT", "10"))
-SEEN_REPOS_TTL_DAYS = int(os.environ.get("SEEN_REPOS_TTL_DAYS", "5"))
-SEEN_REPOS_FILE = Path(__file__).resolve().parent / "seen_repos.json"
+REPO_LIMIT = int(os.environ.get("REPO_LIMIT", "25"))
+POOL_FILE = Path(__file__).resolve().parent / "weekly_pool.json"
+SENT_FILE = Path(__file__).resolve().parent / "sent_repos.json"
 NEW_REPO_DAYS = int(os.environ.get("NEW_REPO_DAYS", "30"))
 
 # GitHub trending sayfasındaki "123 stars today" / "this week" / "this month"
@@ -68,11 +75,7 @@ GOOGLE_ERROR_MARKERS = (
     "That's all we know",
 )
 
-PERIODS = [
-    ("daily", "📅 Günlük Trendler"),
-    ("weekly", "🗓️ Haftalık Trendler"),
-    ("monthly", "📆 Aylık Trendler"),
-]
+WEEKLY_TITLE = "🔥 Bu Haftanın Popüler Repoları"
 
 
 def fetch_trending(period: str, limit: int = REPO_LIMIT) -> list:
@@ -199,35 +202,52 @@ def fetch_starred_repos(username: str) -> set:
     return starred
 
 
-def load_seen_repos() -> dict:
-    """full_name (küçük harf) -> son gösterilme tarihi (YYYY-MM-DD)."""
-    if not SEEN_REPOS_FILE.exists():
+def load_json(path: Path) -> dict:
+    if not path.exists():
         return {}
     try:
-        with open(SEEN_REPOS_FILE, "r", encoding="utf-8") as f:
+        with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
         return data if isinstance(data, dict) else {}
     except (json.JSONDecodeError, OSError):
         return {}
 
 
-def save_seen_repos(seen: dict) -> None:
-    with open(SEEN_REPOS_FILE, "w", encoding="utf-8") as f:
-        json.dump(seen, f, ensure_ascii=False, indent=2, sort_keys=True)
+def save_json(path: Path, data: dict) -> None:
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2, sort_keys=True)
         f.write("\n")
 
 
-def prune_seen_repos(seen: dict, today) -> dict:
-    """SEEN_REPOS_TTL_DAYS süresi geçmiş kayıtları temizler."""
-    pruned = {}
-    for name, date_str in seen.items():
-        try:
-            last_seen = datetime.strptime(date_str, "%Y-%m-%d").date()
-        except ValueError:
-            continue
-        if (today - last_seen).days < SEEN_REPOS_TTL_DAYS:
-            pruned[name] = date_str
-    return pruned
+def parse_count(text) -> int:
+    try:
+        return int(str(text).replace(",", ""))
+    except ValueError:
+        return 0
+
+
+def collect(pool: dict, today, periods) -> None:
+    """Trend sayfalarındaki repoları havuza ekler. Günlük sayfada görülen
+    her gün "days" listesine yazılır; yıldız artışlarının en büyüğü tutulur."""
+    for period in periods:
+        print(f"⏳ {period} trendleri çekiliyor...")
+        repos = fetch_trending(period)
+        for r in repos:
+            entry = pool.setdefault(r["full_name"].lower(), {"days": []})
+            entry.update({
+                "full_name": r["full_name"],
+                "description": r["description"],
+                "stars": r["stars"],
+                "language": r["language"],
+            })
+            gain = parse_count(r["stars_gained"]) if r["stars_gained"] else 0
+            if period == "daily":
+                if today.isoformat() not in entry["days"]:
+                    entry["days"].append(today.isoformat())
+                entry["best_daily_gain"] = max(entry.get("best_daily_gain", 0), gain)
+            else:
+                entry["weekly_gain"] = gain
+        print(f"   → {len(repos)} repo alındı.")
 
 
 def translate_tr(text: str) -> str:
@@ -278,6 +298,12 @@ def stats_badge(forks, open_issues) -> str:
     return f'<span style="background:#f3f4f6;color:#374151;padding:2px 8px;border-radius:10px;font-size:12px;">{text}</span>'
 
 
+def trend_days_badge(days: int) -> str:
+    if not days:
+        return ""
+    return f'<span style="background:#ecfeff;color:#155e75;padding:2px 8px;border-radius:10px;font-size:12px;">📅 Bu hafta {days} gün trend</span>'
+
+
 def stars_gained_badge(stars_gained, label: str) -> str:
     if not stars_gained:
         return ""
@@ -293,7 +319,7 @@ def build_html(sections: dict) -> str:
     <div style="max-width:680px;margin:auto;">
       <div style="background:#24292f;color:#fff;padding:24px;border-radius:12px 12px 0 0;">
         <h1 style="margin:0;font-size:22px;">🔥 GitHub Trending Raporu</h1>
-        <p style="margin:6px 0 0;color:#9ca3af;font-size:14px;">{date_str} — Günlük, haftalık ve aylık popüler repolar</p>
+        <p style="margin:6px 0 0;color:#9ca3af;font-size:14px;">{date_str} — Haftalık özet</p>
       </div>
       <div style="background:#fff;padding:8px 24px 24px;border-radius:0 0 12px 12px;">
     """
@@ -301,8 +327,8 @@ def build_html(sections: dict) -> str:
     if not any(sections.values()):
         html += """
         <p style="color:#6b7280;font-size:14px;text-align:center;padding:32px 0;">
-          🎉 Bugün gösterecek yeni repo yok — trend olanların hepsi ya starlanmış
-          ya da son birkaç günde zaten gösterilmiş.
+          🎉 Bu hafta gösterecek yeni repo yok — trend olanların hepsi ya starlanmış
+          ya da önceki maillerde zaten gösterilmiş.
         </p>
         """
 
@@ -315,6 +341,7 @@ def build_html(sections: dict) -> str:
                 license_badge(repo['license']),
                 archived_badge() if repo.get('archived') else "",
                 new_repo_badge() if repo.get('is_new') else "",
+                trend_days_badge(repo.get('trend_days')),
                 stats_badge(repo.get('forks'), repo.get('open_issues')),
                 stars_gained_badge(repo.get('stars_gained'), repo.get('stars_gained_label')),
             ]))
@@ -356,72 +383,74 @@ def send_mail(html: str, subject: str):
 
 
 def main():
-    print(f"⭐ {GITHUB_USERNAME} kullanıcısının starladığı repolar çekiliyor...")
-    starred = fetch_starred_repos(GITHUB_USERNAME)
-    print(f"   → {len(starred)} starlı repo bulundu, bunlar rapordan hariç tutulacak.")
+    mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    if mode not in ("collect", "send"):
+        sys.exit("Kullanım: python trending_agent.py collect | send [--dry-run]")
 
     tr_today = datetime.now(timezone(timedelta(hours=3))).date()
-    seen_repos = prune_seen_repos(load_seen_repos(), tr_today)
-    # Bu çalıştırma boyunca sabit kalan filtre kümesi: aynı repo bugün birden
-    # fazla periyotta trend olursa, sadece bu run içinde tekrar görünmesini
-    # engellememek için seen_repos'u aşağıda güncelleriz ama filtrelemeyi hep
-    # bu anlık kopya (recently_shown) üzerinden yaparız.
-    #
-    # Not: Bu kural sadece "daily" periyoduna uygulanır. Haftalık/aylık
-    # trend listeleri doğası gereği günden güne pek değişmiyor (aynı repo
-    # haftalarca "bu hafta/ay trend" olarak kalabilir) — onlara da 5 günlük
-    # gizleme uygularsak o bölümler art arda günlerce boş kalabilir.
-    recently_shown = set(seen_repos.keys())
-    print(f"   → Son {SEEN_REPOS_TTL_DAYS} günde gösterilmiş {len(recently_shown)} repo var, bunlar günlük bölümden hariç tutulacak.")
+    pool = load_json(POOL_FILE)
 
-    sections = {}
-    seen_meta = {}           # aynı repo birden fazla periyotta çıkarsa tekrar sorgulama
-    seen_translations = {}  # aynı repo birden fazla periyotta çıkarsa tekrar çevirme
+    if mode == "collect":
+        collect(pool, tr_today, ["daily"])
+        save_json(POOL_FILE, pool)
+        print(f"📦 Havuzda {len(pool)} repo var.")
+        return
 
-    for period, title in PERIODS:
-        print(f"⏳ {period} trendleri çekiliyor...")
-        candidates = fetch_trending(period)
-        if period == "daily":
-            repos = [
-                r for r in candidates
-                if r["full_name"].lower() not in starred
-                and r["full_name"].lower() not in recently_shown
-            ]
-        else:
-            repos = [r for r in candidates if r["full_name"].lower() not in starred]
-        for repo in repos:
-            name = repo["full_name"]
-            if name not in seen_meta:
-                seen_meta[name] = fetch_repo_meta(name)
-                time.sleep(0.3)  # API'ye nazik davran
-            meta = seen_meta[name]
-            repo["license"] = meta["license"]
-            repo["archived"] = meta["archived"]
-            repo["forks"] = meta["forks"]
-            repo["open_issues"] = meta["open_issues"]
-            repo["is_new"] = is_new_repo(meta["created_at"], tr_today)
+    collect(pool, tr_today, ["daily", "weekly"])
+    save_json(POOL_FILE, pool)
 
-            if name not in seen_translations:
-                seen_translations[name] = translate_tr(repo["description"])
-                time.sleep(0.3)  # Google Translate'i rate-limit'e sokmamak için
-            repo["description_tr"] = seen_translations[name]
+    print(f"⭐ {GITHUB_USERNAME} kullanıcısının starladığı repolar çekiliyor...")
+    starred = fetch_starred_repos(GITHUB_USERNAME)
+    sent = load_json(SENT_FILE)
+    print(f"   → {len(starred)} starlı, {len(sent)} önceden gönderilmiş repo hariç tutulacak.")
 
-            if period == "daily":
-                seen_repos[name.lower()] = tr_today.isoformat()
-        sections[title] = repos
-        print(f"   → {len(repos)} repo alındı.")
+    entries = [
+        e for key, e in pool.items()
+        if key not in starred and key not in sent
+    ]
+    # Önce kaç gün trend olduğu, sonra haftalık / en iyi günlük yıldız artışı.
+    entries.sort(key=lambda e: (len(e["days"]), e.get("weekly_gain", 0),
+                                e.get("best_daily_gain", 0)), reverse=True)
 
-    save_seen_repos(seen_repos)
+    repos = []
+    for e in entries:
+        name = e["full_name"]
+        meta = fetch_repo_meta(name)
+        time.sleep(0.3)  # API'ye nazik davran
+        weekly_gain = e.get("weekly_gain", 0)
+        repos.append({
+            "full_name": name,
+            "url": f"https://github.com/{name}",
+            "stars": e["stars"],
+            "language": e["language"],
+            "license": meta["license"],
+            "archived": meta["archived"],
+            "forks": meta["forks"],
+            "open_issues": meta["open_issues"],
+            "is_new": is_new_repo(meta["created_at"], tr_today),
+            "trend_days": len(e["days"]),
+            "stars_gained": f"{weekly_gain:,}" if weekly_gain else (
+                f"{e.get('best_daily_gain', 0):,}" if e.get("best_daily_gain") else None),
+            "stars_gained_label": "bu hafta" if weekly_gain else "en iyi gün",
+            "description_tr": translate_tr(e["description"]),
+        })
+        time.sleep(0.3)  # Google Translate'i rate-limit'e sokmamak için
+    print(f"   → {len(repos)} repo maile girecek.")
 
-    subject = f"🔥 GitHub Trending Raporu — {tr_today.strftime('%d.%m.%Y')}"
-    html = build_html(sections)
+    subject = f"🔥 GitHub Haftalık Trend Raporu — {tr_today.strftime('%d.%m.%Y')}"
+    html = build_html({WEEKLY_TITLE: repos})
 
     if "--dry-run" in sys.argv:
         with open("preview.html", "w", encoding="utf-8") as f:
             f.write(html)
         print("📝 Dry-run: mail gönderilmedi, preview.html oluşturuldu.")
-    else:
-        send_mail(html, subject)
+        return
+
+    send_mail(html, subject)
+    for r in repos:
+        sent[r["full_name"].lower()] = tr_today.isoformat()
+    save_json(SENT_FILE, sent)
+    save_json(POOL_FILE, {})  # yeni hafta boş havuzla başlar
 
 
 if __name__ == "__main__":
