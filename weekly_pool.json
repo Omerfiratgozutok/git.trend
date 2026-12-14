@@ -1,25 +1,37 @@
 {
   "abhinavxd/libredesk": {
-    "best_daily_gain": 247,
+    "best_daily_gain": 773,
     "days": [
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
     "full_name": "abhinavxd/libredesk",
     "language": "Go",
-    "stars": "4,109"
+    "stars": "4,889"
   },
   "alexsjones/llmfit": {
-    "best_daily_gain": 193,
+    "best_daily_gain": 553,
     "days": [
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "full_name": "AlexsJones/llmfit",
     "language": "Rust",
-    "stars": "40,135"
+    "stars": "40,702"
+  },
+  "alishahryar1/free-claude-code": {
+    "best_daily_gain": 500,
+    "days": [
+      "2026-12-15"
+    ],
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "full_name": "Alishahryar1/free-claude-code",
+    "language": "Python",
+    "stars": "79,946"
   },
   "antoniaci/blackbird": {
     "best_daily_gain": 61,
@@ -54,16 +66,47 @@
     "language": "JavaScript",
     "stars": "211,801"
   },
+  "genymobile/scrcpy": {
+    "best_daily_gain": 310,
+    "days": [
+      "2026-12-15"
+    ],
+    "description": "Display and control your Android device",
+    "full_name": "Genymobile/scrcpy",
+    "language": "C",
+    "stars": "157,723"
+  },
+  "heygen-com/hyperframes": {
+    "best_daily_gain": 1923,
+    "days": [
+      "2026-12-15"
+    ],
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "full_name": "heygen-com/hyperframes",
+    "language": "TypeScript",
+    "stars": "103,907"
+  },
+  "horizon-rust/horizon": {
+    "best_daily_gain": 131,
+    "days": [
+      "2026-12-15"
+    ],
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "full_name": "horizon-rust/horizon",
+    "language": "Rust",
+    "stars": "12,779"
+  },
   "keygraphhq/shannon": {
-    "best_daily_gain": 78,
+    "best_daily_gain": 672,
     "days": [
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "full_name": "KeygraphHQ/shannon",
     "language": "TypeScript",
-    "stars": "53,332"
+    "stars": "54,003"
   },
   "koala73/worldmonitor": {
     "best_daily_gain": 606,
@@ -88,26 +131,58 @@
     "stars": "10,254"
   },
   "mksglu/context-mode": {
-    "best_daily_gain": 1067,
+    "best_daily_gain": 1524,
     "days": [
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "full_name": "mksglu/context-mode",
     "language": "JavaScript",
-    "stars": "38,923"
+    "stars": "40,225"
   },
   "nousresearch/hermes-agent": {
-    "best_daily_gain": 579,
+    "best_daily_gain": 676,
     "days": [
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "description": "The agent that grows with you",
     "full_name": "NousResearch/hermes-agent",
     "language": "Python",
-    "stars": "271,600"
+    "stars": "272,238"
+  },
+  "openai/openai-cookbook": {
+    "best_daily_gain": 70,
+    "days": [
+      "2026-12-15"
+    ],
+    "description": "Examples and guides for using the OpenAI API",
+    "full_name": "openai/openai-cookbook",
+    "language": "Jupyter Notebook",
+    "stars": "78,078"
+  },
+  "openai/skills": {
+    "best_daily_gain": 185,
+    "days": [
+      "2026-12-15"
+    ],
+    "description": "Skills Catalog for Codex",
+    "full_name": "openai/skills",
+    "language": "Python",
+    "stars": "29,812"
+  },
+  "qbittorrent/qbittorrent": {
+    "best_daily_gain": 110,
+    "days": [
+      "2026-12-15"
+    ],
+    "description": "qBittorrent BitTorrent client",
+    "full_name": "qbittorrent/qBittorrent",
+    "language": "C++",
+    "stars": "42,569"
   },
   "shiyu-coder/kronos": {
     "best_daily_gain": 65,
@@ -121,14 +196,15 @@
     "stars": "49,030"
   },
   "twobirdsfly/hentai-park": {
-    "best_daily_gain": 1651,
+    "best_daily_gain": 3388,
     "days": [
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "full_name": "twobirdsfly/Hentai-Park",
     "language": "TypeScript",
-    "stars": "11,513"
+    "stars": "14,833"
   }
 }
