@@ -44,6 +44,16 @@
     "language": "Python",
     "stars": "10,790"
   },
+  "bittersecurity/decepticon": {
+    "best_daily_gain": 1689,
+    "days": [
+      "2026-12-16"
+    ],
+    "description": "Autonomous Hacking Agent for Red Team",
+    "full_name": "BitterSecurity/Decepticon",
+    "language": "Python",
+    "stars": "15,753"
+  },
   "cloudflare/security-audit-skill": {
     "best_daily_gain": 835,
     "days": [
@@ -54,6 +64,16 @@
     "full_name": "cloudflare/security-audit-skill",
     "language": "JavaScript",
     "stars": "86,941"
+  },
+  "danieldaeschle/rusty-teams": {
+    "best_daily_gain": 616,
+    "days": [
+      "2026-12-16"
+    ],
+    "description": "A fast, native Microsoft Teams chat client.",
+    "full_name": "danieldaeschle/rusty-teams",
+    "language": "Rust",
+    "stars": "1,770"
   },
   "dietrichgebert/ponytail": {
     "best_daily_gain": 1323,
@@ -77,24 +97,26 @@
     "stars": "157,723"
   },
   "heygen-com/hyperframes": {
-    "best_daily_gain": 1923,
+    "best_daily_gain": 3188,
     "days": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "full_name": "heygen-com/hyperframes",
     "language": "TypeScript",
-    "stars": "103,907"
+    "stars": "106,513"
   },
   "horizon-rust/horizon": {
-    "best_daily_gain": 131,
+    "best_daily_gain": 1215,
     "days": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "description": "Minecraft 26.3 rewritten in Rust.",
     "full_name": "horizon-rust/horizon",
     "language": "Rust",
-    "stars": "12,779"
+    "stars": "13,878"
   },
   "keygraphhq/shannon": {
     "best_daily_gain": 672,
@@ -119,6 +141,16 @@
     "language": "TypeScript",
     "stars": "94,084"
   },
+  "mattpocock/skills": {
+    "best_daily_gain": 904,
+    "days": [
+      "2026-12-16"
+    ],
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "full_name": "mattpocock/skills",
+    "language": "Shell",
+    "stars": "348,157"
+  },
   "mervinpraison/praisonai": {
     "best_daily_gain": 27,
     "days": [
@@ -135,24 +167,36 @@
     "days": [
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "full_name": "mksglu/context-mode",
     "language": "JavaScript",
-    "stars": "40,225"
+    "stars": "41,092"
   },
   "nousresearch/hermes-agent": {
     "best_daily_gain": 676,
     "days": [
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "description": "The agent that grows with you",
     "full_name": "NousResearch/hermes-agent",
     "language": "Python",
-    "stars": "272,238"
+    "stars": "272,944"
+  },
+  "obra/superpowers": {
+    "best_daily_gain": 589,
+    "days": [
+      "2026-12-16"
+    ],
+    "description": "An agentic skills framework & software development methodology that works.",
+    "full_name": "obra/superpowers",
+    "language": "Shell",
+    "stars": "338,441"
   },
   "openai/openai-cookbook": {
     "best_daily_gain": 70,
@@ -163,6 +207,16 @@
     "full_name": "openai/openai-cookbook",
     "language": "Jupyter Notebook",
     "stars": "78,078"
+  },
+  "openai/plugins": {
+    "best_daily_gain": 232,
+    "days": [
+      "2026-12-16"
+    ],
+    "description": "OpenAI Plugins",
+    "full_name": "openai/plugins",
+    "language": "JavaScript",
+    "stars": "9,115"
   },
   "openai/skills": {
     "best_daily_gain": 185,
@@ -185,26 +239,28 @@
     "stars": "42,569"
   },
   "shiyu-coder/kronos": {
-    "best_daily_gain": 65,
+    "best_daily_gain": 109,
     "days": [
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-16"
     ],
     "description": "Kronos: A Foundation Model for the Language of Financial Markets",
     "full_name": "shiyu-coder/Kronos",
     "language": "Python",
-    "stars": "49,030"
+    "stars": "49,420"
   },
   "twobirdsfly/hentai-park": {
     "best_daily_gain": 3388,
     "days": [
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "full_name": "twobirdsfly/Hentai-Park",
     "language": "TypeScript",
-    "stars": "14,833"
+    "stars": "17,233"
   }
 }
