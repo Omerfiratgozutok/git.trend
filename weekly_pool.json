@@ -44,15 +44,26 @@
     "language": "Python",
     "stars": "10,790"
   },
-  "bittersecurity/decepticon": {
-    "best_daily_gain": 1689,
+  "aquasecurity/trivy": {
+    "best_daily_gain": 77,
     "days": [
-      "2026-12-16"
+      "2026-12-17"
+    ],
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "full_name": "aquasecurity/trivy",
+    "language": "Go",
+    "stars": "40,444"
+  },
+  "bittersecurity/decepticon": {
+    "best_daily_gain": 2615,
+    "days": [
+      "2026-12-16",
+      "2026-12-17"
     ],
     "description": "Autonomous Hacking Agent for Red Team",
     "full_name": "BitterSecurity/Decepticon",
     "language": "Python",
-    "stars": "15,753"
+    "stars": "17,751"
   },
   "cloudflare/security-audit-skill": {
     "best_daily_gain": 835,
@@ -66,14 +77,15 @@
     "stars": "86,941"
   },
   "danieldaeschle/rusty-teams": {
-    "best_daily_gain": 616,
+    "best_daily_gain": 830,
     "days": [
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "description": "A fast, native Microsoft Teams chat client.",
     "full_name": "danieldaeschle/rusty-teams",
     "language": "Rust",
-    "stars": "1,770"
+    "stars": "2,534"
   },
   "dietrichgebert/ponytail": {
     "best_daily_gain": 1323,
@@ -96,27 +108,49 @@
     "language": "C",
     "stars": "157,723"
   },
+  "gofiber/fiber": {
+    "best_daily_gain": 124,
+    "days": [
+      "2026-12-17"
+    ],
+    "description": "⚡️ Express inspired web framework written in Go",
+    "full_name": "gofiber/fiber",
+    "language": "Go",
+    "stars": "40,639"
+  },
   "heygen-com/hyperframes": {
     "best_daily_gain": 3188,
     "days": [
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "full_name": "heygen-com/hyperframes",
     "language": "TypeScript",
-    "stars": "106,513"
+    "stars": "108,412"
   },
   "horizon-rust/horizon": {
     "best_daily_gain": 1215,
     "days": [
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "description": "Minecraft 26.3 rewritten in Rust.",
     "full_name": "horizon-rust/horizon",
     "language": "Rust",
-    "stars": "13,878"
+    "stars": "14,762"
+  },
+  "jamwithai/production-agentic-rag-course": {
+    "best_daily_gain": 170,
+    "days": [
+      "2026-12-17"
+    ],
+    "description": "",
+    "full_name": "jamwithai/production-agentic-rag-course",
+    "language": "Python",
+    "stars": "10,852"
   },
   "keygraphhq/shannon": {
     "best_daily_gain": 672,
@@ -142,14 +176,15 @@
     "stars": "94,084"
   },
   "mattpocock/skills": {
-    "best_daily_gain": 904,
+    "best_daily_gain": 1313,
     "days": [
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "full_name": "mattpocock/skills",
     "language": "Shell",
-    "stars": "348,157"
+    "stars": "349,489"
   },
   "mervinpraison/praisonai": {
     "best_daily_gain": 27,
@@ -209,14 +244,15 @@
     "stars": "78,078"
   },
   "openai/plugins": {
-    "best_daily_gain": 232,
+    "best_daily_gain": 621,
     "days": [
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "description": "OpenAI Plugins",
     "full_name": "openai/plugins",
     "language": "JavaScript",
-    "stars": "9,115"
+    "stars": "9,980"
   },
   "openai/skills": {
     "best_daily_gain": 185,
@@ -237,6 +273,16 @@
     "full_name": "qbittorrent/qBittorrent",
     "language": "C++",
     "stars": "42,569"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "best_daily_gain": 899,
+    "days": [
+      "2026-12-17"
+    ],
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "language": "HTML",
+    "stars": "71,167"
   },
   "shiyu-coder/kronos": {
     "best_daily_gain": 109,
@@ -262,5 +308,25 @@
     "full_name": "twobirdsfly/Hentai-Park",
     "language": "TypeScript",
     "stars": "17,233"
+  },
+  "vllm-project/vllm-ascend": {
+    "best_daily_gain": 6,
+    "days": [
+      "2026-12-17"
+    ],
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "full_name": "vllm-project/vllm-ascend",
+    "language": "Python",
+    "stars": "3,342"
+  },
+  "zaneris/passenger": {
+    "best_daily_gain": 521,
+    "days": [
+      "2026-12-17"
+    ],
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "full_name": "Zaneris/passenger",
+    "language": "C#",
+    "stars": "1,850"
   }
 }
