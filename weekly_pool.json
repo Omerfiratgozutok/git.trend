@@ -45,25 +45,27 @@
     "stars": "10,790"
   },
   "aquasecurity/trivy": {
-    "best_daily_gain": 77,
+    "best_daily_gain": 366,
     "days": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "full_name": "aquasecurity/trivy",
     "language": "Go",
-    "stars": "40,444"
+    "stars": "40,776"
   },
   "bittersecurity/decepticon": {
     "best_daily_gain": 2615,
     "days": [
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "description": "Autonomous Hacking Agent for Red Team",
     "full_name": "BitterSecurity/Decepticon",
     "language": "Python",
-    "stars": "17,751"
+    "stars": "19,050"
   },
   "cloudflare/security-audit-skill": {
     "best_daily_gain": 835,
@@ -76,16 +78,27 @@
     "language": "JavaScript",
     "stars": "86,941"
   },
+  "commaai/openpilot": {
+    "best_daily_gain": 264,
+    "days": [
+      "2026-12-18"
+    ],
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "full_name": "commaai/openpilot",
+    "language": "Python",
+    "stars": "65,239"
+  },
   "danieldaeschle/rusty-teams": {
     "best_daily_gain": 830,
     "days": [
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "description": "A fast, native Microsoft Teams chat client.",
     "full_name": "danieldaeschle/rusty-teams",
     "language": "Rust",
-    "stars": "2,534"
+    "stars": "3,027"
   },
   "dietrichgebert/ponytail": {
     "best_daily_gain": 1323,
@@ -109,14 +122,25 @@
     "stars": "157,723"
   },
   "gofiber/fiber": {
-    "best_daily_gain": 124,
+    "best_daily_gain": 388,
     "days": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "description": "⚡️ Express inspired web framework written in Go",
     "full_name": "gofiber/fiber",
     "language": "Go",
-    "stars": "40,639"
+    "stars": "40,937"
+  },
+  "google-gemini/gemini-skills": {
+    "best_daily_gain": 242,
+    "days": [
+      "2026-12-18"
+    ],
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "full_name": "google-gemini/gemini-skills",
+    "language": "Python",
+    "stars": "5,890"
   },
   "heygen-com/hyperframes": {
     "best_daily_gain": 3188,
@@ -176,15 +200,16 @@
     "stars": "94,084"
   },
   "mattpocock/skills": {
-    "best_daily_gain": 1313,
+    "best_daily_gain": 1341,
     "days": [
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "full_name": "mattpocock/skills",
     "language": "Shell",
-    "stars": "349,489"
+    "stars": "350,743"
   },
   "mervinpraison/praisonai": {
     "best_daily_gain": 27,
@@ -226,12 +251,13 @@
   "obra/superpowers": {
     "best_daily_gain": 589,
     "days": [
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-18"
     ],
     "description": "An agentic skills framework & software development methodology that works.",
     "full_name": "obra/superpowers",
     "language": "Shell",
-    "stars": "338,441"
+    "stars": "339,733"
   },
   "openai/openai-cookbook": {
     "best_daily_gain": 70,
@@ -244,15 +270,16 @@
     "stars": "78,078"
   },
   "openai/plugins": {
-    "best_daily_gain": 621,
+    "best_daily_gain": 1238,
     "days": [
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "description": "OpenAI Plugins",
     "full_name": "openai/plugins",
     "language": "JavaScript",
-    "stars": "9,980"
+    "stars": "11,130"
   },
   "openai/skills": {
     "best_daily_gain": 185,
@@ -275,14 +302,15 @@
     "stars": "42,569"
   },
   "shanraisshan/claude-code-best-practice": {
-    "best_daily_gain": 899,
+    "best_daily_gain": 1270,
     "days": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "description": "from vibe coding to agentic engineering - practice makes claude perfect",
     "full_name": "shanraisshan/claude-code-best-practice",
     "language": "HTML",
-    "stars": "71,167"
+    "stars": "72,384"
   },
   "shiyu-coder/kronos": {
     "best_daily_gain": 109,
@@ -322,11 +350,12 @@
   "zaneris/passenger": {
     "best_daily_gain": 521,
     "days": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
-    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
     "full_name": "Zaneris/passenger",
     "language": "C#",
-    "stars": "1,850"
+    "stars": "2,140"
   }
 }
