@@ -48,12 +48,13 @@
     "best_daily_gain": 366,
     "days": [
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "full_name": "aquasecurity/trivy",
     "language": "Go",
-    "stars": "40,776"
+    "stars": "41,070"
   },
   "bittersecurity/decepticon": {
     "best_daily_gain": 2615,
@@ -79,14 +80,15 @@
     "stars": "86,941"
   },
   "commaai/openpilot": {
-    "best_daily_gain": 264,
+    "best_daily_gain": 715,
     "days": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
     "full_name": "commaai/openpilot",
     "language": "Python",
-    "stars": "65,239"
+    "stars": "65,796"
   },
   "danieldaeschle/rusty-teams": {
     "best_daily_gain": 830,
@@ -111,6 +113,16 @@
     "language": "JavaScript",
     "stars": "211,801"
   },
+  "fastrepl/anarlog": {
+    "best_daily_gain": 16,
+    "days": [
+      "2026-12-19"
+    ],
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "full_name": "fastrepl/anarlog",
+    "language": "Rust",
+    "stars": "10,499"
+  },
   "genymobile/scrcpy": {
     "best_daily_gain": 310,
     "days": [
@@ -133,14 +145,15 @@
     "stars": "40,937"
   },
   "google-gemini/gemini-skills": {
-    "best_daily_gain": 242,
+    "best_daily_gain": 711,
     "days": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "description": "Skills for the Gemini API, SDK and model/agent interactions",
     "full_name": "google-gemini/gemini-skills",
     "language": "Python",
-    "stars": "5,890"
+    "stars": "6,535"
   },
   "heygen-com/hyperframes": {
     "best_daily_gain": 3188,
@@ -199,17 +212,28 @@
     "language": "TypeScript",
     "stars": "94,084"
   },
+  "leonxlnx/cinetic": {
+    "best_daily_gain": 768,
+    "days": [
+      "2026-12-19"
+    ],
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "full_name": "Leonxlnx/cinetic",
+    "language": "TypeScript",
+    "stars": "3,884"
+  },
   "mattpocock/skills": {
     "best_daily_gain": 1341,
     "days": [
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "full_name": "mattpocock/skills",
     "language": "Shell",
-    "stars": "350,743"
+    "stars": "351,951"
   },
   "mervinpraison/praisonai": {
     "best_daily_gain": 27,
@@ -248,16 +272,27 @@
     "language": "Python",
     "stars": "272,944"
   },
+  "nvidia/physicsnemo": {
+    "best_daily_gain": 37,
+    "days": [
+      "2026-12-19"
+    ],
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "full_name": "NVIDIA/physicsnemo",
+    "language": "Python",
+    "stars": "3,788"
+  },
   "obra/superpowers": {
-    "best_daily_gain": 589,
+    "best_daily_gain": 715,
     "days": [
       "2026-12-16",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "description": "An agentic skills framework & software development methodology that works.",
     "full_name": "obra/superpowers",
     "language": "Shell",
-    "stars": "339,733"
+    "stars": "340,391"
   },
   "openai/openai-cookbook": {
     "best_daily_gain": 70,
@@ -274,12 +309,13 @@
     "days": [
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "description": "OpenAI Plugins",
     "full_name": "openai/plugins",
     "language": "JavaScript",
-    "stars": "11,130"
+    "stars": "11,958"
   },
   "openai/skills": {
     "best_daily_gain": 185,
@@ -290,6 +326,16 @@
     "full_name": "openai/skills",
     "language": "Python",
     "stars": "29,812"
+  },
+  "php/php-src": {
+    "best_daily_gain": 41,
+    "days": [
+      "2026-12-19"
+    ],
+    "description": "The PHP Interpreter",
+    "full_name": "php/php-src",
+    "language": "C",
+    "stars": "41,974"
   },
   "qbittorrent/qbittorrent": {
     "best_daily_gain": 110,
@@ -305,12 +351,13 @@
     "best_daily_gain": 1270,
     "days": [
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "description": "from vibe coding to agentic engineering - practice makes claude perfect",
     "full_name": "shanraisshan/claude-code-best-practice",
     "language": "HTML",
-    "stars": "72,384"
+    "stars": "73,440"
   },
   "shiyu-coder/kronos": {
     "best_daily_gain": 109,
@@ -337,15 +384,26 @@
     "language": "TypeScript",
     "stars": "17,233"
   },
-  "vllm-project/vllm-ascend": {
-    "best_daily_gain": 6,
+  "unitycatalog/unitycatalog": {
+    "best_daily_gain": 112,
     "days": [
-      "2026-12-17"
+      "2026-12-19"
+    ],
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "full_name": "unitycatalog/unitycatalog",
+    "language": "Java",
+    "stars": "3,952"
+  },
+  "vllm-project/vllm-ascend": {
+    "best_daily_gain": 30,
+    "days": [
+      "2026-12-17",
+      "2026-12-19"
     ],
     "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
     "full_name": "vllm-project/vllm-ascend",
     "language": "Python",
-    "stars": "3,342"
+    "stars": "3,502"
   },
   "zaneris/passenger": {
     "best_daily_gain": 521,
