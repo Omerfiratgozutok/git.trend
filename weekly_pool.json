@@ -1,4 +1,14 @@
 {
+  "0x4m4/hexstrike-ai": {
+    "best_daily_gain": 334,
+    "days": [
+      "2026-12-20"
+    ],
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "full_name": "0x4m4/hexstrike-ai",
+    "language": "Python",
+    "stars": "15,673"
+  },
   "abhinavxd/libredesk": {
     "best_daily_gain": 773,
     "days": [
@@ -32,6 +42,16 @@
     "full_name": "Alishahryar1/free-claude-code",
     "language": "Python",
     "stars": "79,946"
+  },
+  "antirez/ds4": {
+    "best_daily_gain": 95,
+    "days": [
+      "2026-12-20"
+    ],
+    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "full_name": "antirez/ds4",
+    "language": "C",
+    "stars": "24,830"
   },
   "antoniaci/blackbird": {
     "best_daily_gain": 61,
@@ -83,12 +103,13 @@
     "best_daily_gain": 715,
     "days": [
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
     "full_name": "commaai/openpilot",
     "language": "Python",
-    "stars": "65,796"
+    "stars": "66,158"
   },
   "danieldaeschle/rusty-teams": {
     "best_daily_gain": 830,
@@ -114,14 +135,15 @@
     "stars": "211,801"
   },
   "fastrepl/anarlog": {
-    "best_daily_gain": 16,
+    "best_daily_gain": 598,
     "days": [
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "full_name": "fastrepl/anarlog",
     "language": "Rust",
-    "stars": "10,499"
+    "stars": "11,037"
   },
   "genymobile/scrcpy": {
     "best_daily_gain": 310,
@@ -148,12 +170,23 @@
     "best_daily_gain": 711,
     "days": [
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "description": "Skills for the Gemini API, SDK and model/agent interactions",
     "full_name": "google-gemini/gemini-skills",
     "language": "Python",
-    "stars": "6,535"
+    "stars": "7,034"
+  },
+  "google/gnm": {
+    "best_daily_gain": 329,
+    "days": [
+      "2026-12-20"
+    ],
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "full_name": "google/GNM",
+    "language": "Python",
+    "stars": "2,823"
   },
   "heygen-com/hyperframes": {
     "best_daily_gain": 3188,
@@ -167,6 +200,26 @@
     "language": "TypeScript",
     "stars": "108,412"
   },
+  "hiveforensics-ai/knolo-core": {
+    "best_daily_gain": 12,
+    "days": [
+      "2026-12-20"
+    ],
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "full_name": "HiveForensics-AI/knolo-core",
+    "language": "JavaScript",
+    "stars": "419"
+  },
+  "hkuds/vibe-trading": {
+    "best_daily_gain": 241,
+    "days": [
+      "2026-12-20"
+    ],
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "full_name": "HKUDS/Vibe-Trading",
+    "language": "Python",
+    "stars": "40,632"
+  },
   "horizon-rust/horizon": {
     "best_daily_gain": 1215,
     "days": [
@@ -178,6 +231,16 @@
     "full_name": "horizon-rust/horizon",
     "language": "Rust",
     "stars": "14,762"
+  },
+  "immich-app/immich": {
+    "best_daily_gain": 197,
+    "days": [
+      "2026-12-20"
+    ],
+    "description": "High performance self-hosted photo and video management solution.",
+    "full_name": "immich-app/immich",
+    "language": "TypeScript",
+    "stars": "122,245"
   },
   "jamwithai/production-agentic-rag-course": {
     "best_daily_gain": 170,
@@ -213,14 +276,15 @@
     "stars": "94,084"
   },
   "leonxlnx/cinetic": {
-    "best_daily_gain": 768,
+    "best_daily_gain": 1319,
     "days": [
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "full_name": "Leonxlnx/cinetic",
     "language": "TypeScript",
-    "stars": "3,884"
+    "stars": "5,168"
   },
   "mattpocock/skills": {
     "best_daily_gain": 1341,
@@ -228,12 +292,13 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "full_name": "mattpocock/skills",
     "language": "Shell",
-    "stars": "351,951"
+    "stars": "352,966"
   },
   "mervinpraison/praisonai": {
     "best_daily_gain": 27,
@@ -273,14 +338,15 @@
     "stars": "272,944"
   },
   "nvidia/physicsnemo": {
-    "best_daily_gain": 37,
+    "best_daily_gain": 305,
     "days": [
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
     "full_name": "NVIDIA/physicsnemo",
     "language": "Python",
-    "stars": "3,788"
+    "stars": "4,092"
   },
   "obra/superpowers": {
     "best_daily_gain": 715,
@@ -347,6 +413,16 @@
     "language": "C++",
     "stars": "42,569"
   },
+  "seemoo-lab/openhaystack": {
+    "best_daily_gain": 189,
+    "days": [
+      "2026-12-20"
+    ],
+    "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+    "full_name": "seemoo-lab/openhaystack",
+    "language": "Swift",
+    "stars": "14,906"
+  },
   "shanraisshan/claude-code-best-practice": {
     "best_daily_gain": 1270,
     "days": [
@@ -370,6 +446,16 @@
     "full_name": "shiyu-coder/Kronos",
     "language": "Python",
     "stars": "49,420"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "best_daily_gain": 83,
+    "days": [
+      "2026-12-20"
+    ],
+    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "full_name": "sickn33/agentic-awesome-skills",
+    "language": "Python",
+    "stars": "52,089"
   },
   "twobirdsfly/hentai-park": {
     "best_daily_gain": 3388,
