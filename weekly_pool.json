@@ -3,12 +3,13 @@
     "best_daily_gain": 454,
     "days": [
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
     "full_name": "1jehuang/jcode",
     "language": "Rust",
-    "stars": "23,399"
+    "stars": "23,708"
   },
   "affaan-m/ecc": {
     "best_daily_gain": 605,
@@ -29,6 +30,16 @@
     "full_name": "ag-ui-protocol/ag-ui",
     "language": "TypeScript",
     "stars": "23,289"
+  },
+  "alibaba/open-code-review": {
+    "best_daily_gain": 55,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "full_name": "alibaba/open-code-review",
+    "language": "Go",
+    "stars": "59,941"
   },
   "antirez/ds4": {
     "best_daily_gain": 202,
@@ -52,46 +63,80 @@
     "stars": "132,990"
   },
   "deepseek-ai/3fs": {
-    "best_daily_gain": 482,
+    "best_daily_gain": 568,
     "days": [
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "full_name": "deepseek-ai/3FS",
     "language": "C++",
-    "stars": "11,546"
+    "stars": "12,079"
+  },
+  "earendil-works/pi": {
+    "best_daily_gain": 310,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "full_name": "earendil-works/pi",
+    "language": "TypeScript",
+    "stars": "128,483"
   },
   "fastrepl/anarlog": {
-    "best_daily_gain": 791,
+    "best_daily_gain": 803,
     "days": [
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "full_name": "fastrepl/anarlog",
     "language": "Rust",
-    "stars": "12,450"
+    "stars": "13,180"
   },
   "google-research/harness2": {
-    "best_daily_gain": 357,
+    "best_daily_gain": 516,
     "days": [
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-23"
     ],
     "description": "",
     "full_name": "google-research/harness2",
     "language": "Python",
-    "stars": "30,823"
+    "stars": "32,294"
   },
   "google/gnm": {
-    "best_daily_gain": 1826,
+    "best_daily_gain": 2300,
     "days": [
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "full_name": "google/GNM",
     "language": "Python",
-    "stars": "6,417"
+    "stars": "8,122"
+  },
+  "google/skills": {
+    "best_daily_gain": 109,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "Agent Skills for Google products and technologies",
+    "full_name": "google/skills",
+    "language": "Python",
+    "stars": "26,676"
+  },
+  "hacksider/deep-live-cam": {
+    "best_daily_gain": 412,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "full_name": "hacksider/Deep-Live-Cam",
+    "language": "Python",
+    "stars": "100,583"
   },
   "hiveforensics-ai/knolo-core": {
     "best_daily_gain": 471,
@@ -105,14 +150,15 @@
     "stars": "1,151"
   },
   "hkuds/vibe-trading": {
-    "best_daily_gain": 302,
+    "best_daily_gain": 829,
     "days": [
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "full_name": "HKUDS/Vibe-Trading",
     "language": "Python",
-    "stars": "41,624"
+    "stars": "42,344"
   },
   "huskerminion/techo5": {
     "best_daily_gain": 158,
@@ -134,47 +180,91 @@
     "language": "TypeScript",
     "stars": "122,893"
   },
+  "jakubantalik/transitions.dev": {
+    "best_daily_gain": 110,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "full_name": "Jakubantalik/transitions.dev",
+    "language": "HTML",
+    "stars": "7,402"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "best_daily_gain": 457,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "full_name": "kalil0321/reverse-api-engineer",
+    "language": "Python",
+    "stars": "7,624"
+  },
   "leonxlnx/cinetic": {
-    "best_daily_gain": 1919,
+    "best_daily_gain": 1932,
     "days": [
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "full_name": "Leonxlnx/cinetic",
     "language": "TypeScript",
-    "stars": "8,654"
+    "stars": "10,325"
   },
   "mengto/skills": {
-    "best_daily_gain": 550,
+    "best_daily_gain": 918,
     "days": [
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
     "full_name": "MengTo/Skills",
     "language": "HTML",
-    "stars": "12,277"
+    "stars": "13,093"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "best_daily_gain": 415,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "language": "Python",
+    "stars": "167,186"
   },
   "nvidia/garak": {
-    "best_daily_gain": 647,
+    "best_daily_gain": 1024,
     "days": [
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "description": "the LLM vulnerability scanner",
     "full_name": "NVIDIA/garak",
     "language": "Python",
-    "stars": "11,788"
+    "stars": "12,473"
+  },
+  "nvidia/noca": {
+    "best_daily_gain": 2494,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "full_name": "NVIDIA/NOCA",
+    "language": "Python",
+    "stars": "8,418"
   },
   "openhackai/openhack": {
     "best_daily_gain": 1189,
     "days": [
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "description": "The #1 Open Source Pentest Harness",
     "full_name": "openhackai/OpenHack",
     "language": "TypeScript",
-    "stars": "3,955"
+    "stars": "4,865"
   },
   "scenario-labs/skills": {
     "best_daily_gain": 102,
@@ -205,6 +295,26 @@
     "full_name": "SnailSploit/Claude-Red",
     "language": "Python",
     "stars": "12,897"
+  },
+  "twbs/bootstrap": {
+    "best_daily_gain": 16,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "full_name": "twbs/bootstrap",
+    "language": "JavaScript",
+    "stars": "175,350"
+  },
+  "vitejs/vite": {
+    "best_daily_gain": 32,
+    "days": [
+      "2026-12-23"
+    ],
+    "description": "Next generation frontend tooling. It's fast!",
+    "full_name": "vitejs/vite",
+    "language": "TypeScript",
+    "stars": "84,747"
   },
   "zhulinsen/daily_stock_analysis": {
     "best_daily_gain": 110,
