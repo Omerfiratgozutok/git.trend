@@ -4,12 +4,13 @@
     "days": [
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
     "full_name": "1jehuang/jcode",
     "language": "Rust",
-    "stars": "23,708"
+    "stars": "23,945"
   },
   "affaan-m/ecc": {
     "best_daily_gain": 605,
@@ -32,14 +33,15 @@
     "stars": "23,289"
   },
   "alibaba/open-code-review": {
-    "best_daily_gain": 55,
+    "best_daily_gain": 419,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
     "full_name": "alibaba/open-code-review",
     "language": "Go",
-    "stars": "59,941"
+    "stars": "60,320"
   },
   "antirez/ds4": {
     "best_daily_gain": 202,
@@ -66,77 +68,84 @@
     "best_daily_gain": 568,
     "days": [
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "full_name": "deepseek-ai/3FS",
     "language": "C++",
-    "stars": "12,079"
+    "stars": "12,515"
   },
   "earendil-works/pi": {
-    "best_daily_gain": 310,
+    "best_daily_gain": 534,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
     "full_name": "earendil-works/pi",
     "language": "TypeScript",
-    "stars": "128,483"
+    "stars": "128,931"
   },
   "fastrepl/anarlog": {
     "best_daily_gain": 803,
     "days": [
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "full_name": "fastrepl/anarlog",
     "language": "Rust",
-    "stars": "13,180"
+    "stars": "13,774"
   },
   "google-research/harness2": {
-    "best_daily_gain": 516,
+    "best_daily_gain": 839,
     "days": [
       "2026-12-21",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "",
     "full_name": "google-research/harness2",
     "language": "Python",
-    "stars": "32,294"
+    "stars": "33,008"
   },
   "google/gnm": {
     "best_daily_gain": 2300,
     "days": [
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "full_name": "google/GNM",
     "language": "Python",
-    "stars": "8,122"
+    "stars": "8,925"
   },
   "google/skills": {
-    "best_daily_gain": 109,
+    "best_daily_gain": 430,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "Agent Skills for Google products and technologies",
     "full_name": "google/skills",
     "language": "Python",
-    "stars": "26,676"
+    "stars": "27,128"
   },
   "hacksider/deep-live-cam": {
-    "best_daily_gain": 412,
+    "best_daily_gain": 858,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "real time face swap and one-click video deepfake with only a single image",
     "full_name": "hacksider/Deep-Live-Cam",
     "language": "Python",
-    "stars": "100,583"
+    "stars": "101,449"
   },
   "hiveforensics-ai/knolo-core": {
     "best_daily_gain": 471,
@@ -153,12 +162,13 @@
     "best_daily_gain": 829,
     "days": [
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "full_name": "HKUDS/Vibe-Trading",
     "language": "Python",
-    "stars": "42,344"
+    "stars": "43,094"
   },
   "huskerminion/techo5": {
     "best_daily_gain": 158,
@@ -181,90 +191,98 @@
     "stars": "122,893"
   },
   "jakubantalik/transitions.dev": {
-    "best_daily_gain": 110,
+    "best_daily_gain": 495,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
     "full_name": "Jakubantalik/transitions.dev",
     "language": "HTML",
-    "stars": "7,402"
+    "stars": "7,873"
   },
   "kalil0321/reverse-api-engineer": {
-    "best_daily_gain": 457,
+    "best_daily_gain": 851,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "full_name": "kalil0321/reverse-api-engineer",
     "language": "Python",
-    "stars": "7,624"
+    "stars": "8,455"
   },
   "leonxlnx/cinetic": {
     "best_daily_gain": 1932,
     "days": [
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "full_name": "Leonxlnx/cinetic",
     "language": "TypeScript",
-    "stars": "10,325"
+    "stars": "11,492"
   },
   "mengto/skills": {
     "best_daily_gain": 918,
     "days": [
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
     "full_name": "MengTo/Skills",
     "language": "HTML",
-    "stars": "13,093"
+    "stars": "13,635"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "best_daily_gain": 415,
+    "best_daily_gain": 1255,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "language": "Python",
-    "stars": "167,186"
+    "stars": "168,422"
   },
   "nvidia/garak": {
     "best_daily_gain": 1024,
     "days": [
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "the LLM vulnerability scanner",
     "full_name": "NVIDIA/garak",
     "language": "Python",
-    "stars": "12,473"
+    "stars": "12,886"
   },
   "nvidia/noca": {
-    "best_daily_gain": 2494,
+    "best_daily_gain": 2976,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
     "full_name": "NVIDIA/NOCA",
     "language": "Python",
-    "stars": "8,418"
+    "stars": "10,994"
   },
   "openhackai/openhack": {
     "best_daily_gain": 1189,
     "days": [
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "The #1 Open Source Pentest Harness",
     "full_name": "openhackai/OpenHack",
     "language": "TypeScript",
-    "stars": "4,865"
+    "stars": "5,705"
   },
   "scenario-labs/skills": {
     "best_daily_gain": 102,
@@ -297,24 +315,26 @@
     "stars": "12,897"
   },
   "twbs/bootstrap": {
-    "best_daily_gain": 16,
+    "best_daily_gain": 310,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
     "full_name": "twbs/bootstrap",
     "language": "JavaScript",
-    "stars": "175,350"
+    "stars": "175,638"
   },
   "vitejs/vite": {
-    "best_daily_gain": 32,
+    "best_daily_gain": 291,
     "days": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "description": "Next generation frontend tooling. It's fast!",
     "full_name": "vitejs/vite",
     "language": "TypeScript",
-    "stars": "84,747"
+    "stars": "85,018"
   },
   "zhulinsen/daily_stock_analysis": {
     "best_daily_gain": 110,
