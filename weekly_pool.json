@@ -33,15 +33,36 @@
     "stars": "23,289"
   },
   "alibaba/open-code-review": {
-    "best_daily_gain": 419,
+    "best_daily_gain": 440,
     "days": [
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
     "full_name": "alibaba/open-code-review",
     "language": "Go",
-    "stars": "60,320"
+    "stars": "60,807"
+  },
+  "anthropics/sandbox-runtime": {
+    "best_daily_gain": 429,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "full_name": "anthropics/sandbox-runtime",
+    "language": "TypeScript",
+    "stars": "8,321"
+  },
+  "anthropics/skills": {
+    "best_daily_gain": 417,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "Public repository for Agent Skills",
+    "full_name": "anthropics/skills",
+    "language": "Python",
+    "stars": "211,817"
   },
   "antirez/ds4": {
     "best_daily_gain": 202,
@@ -52,6 +73,16 @@
     "full_name": "antirez/ds4",
     "language": "C",
     "stars": "25,023"
+  },
+  "berriai/litellm": {
+    "best_daily_gain": 80,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "full_name": "BerriAI/litellm",
+    "language": "Python",
+    "stars": "65,763"
   },
   "debpalash/voicestudio": {
     "best_daily_gain": 1738,
@@ -80,12 +111,23 @@
     "best_daily_gain": 534,
     "days": [
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
     "full_name": "earendil-works/pi",
     "language": "TypeScript",
-    "stars": "128,931"
+    "stars": "129,364"
+  },
+  "f/prompts.chat": {
+    "best_daily_gain": 146,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "full_name": "f/prompts.chat",
+    "language": "MDX",
+    "stars": "181,048"
   },
   "fastrepl/anarlog": {
     "best_daily_gain": 803,
@@ -93,12 +135,23 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "full_name": "fastrepl/anarlog",
     "language": "Rust",
-    "stars": "13,774"
+    "stars": "14,105"
+  },
+  "google-gemini/demolab": {
+    "best_daily_gain": 550,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "full_name": "google-gemini/demolab",
+    "language": "JavaScript",
+    "stars": "9,306"
   },
   "google-research/harness2": {
     "best_daily_gain": 839,
@@ -129,23 +182,25 @@
     "best_daily_gain": 430,
     "days": [
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "description": "Agent Skills for Google products and technologies",
     "full_name": "google/skills",
     "language": "Python",
-    "stars": "27,128"
+    "stars": "27,393"
   },
   "hacksider/deep-live-cam": {
     "best_daily_gain": 858,
     "days": [
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "description": "real time face swap and one-click video deepfake with only a single image",
     "full_name": "hacksider/Deep-Live-Cam",
     "language": "Python",
-    "stars": "101,449"
+    "stars": "101,837"
   },
   "hiveforensics-ai/knolo-core": {
     "best_daily_gain": 471,
@@ -202,15 +257,16 @@
     "stars": "7,873"
   },
   "kalil0321/reverse-api-engineer": {
-    "best_daily_gain": 851,
+    "best_daily_gain": 1391,
     "days": [
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "full_name": "kalil0321/reverse-api-engineer",
     "language": "Python",
-    "stars": "8,455"
+    "stars": "9,840"
   },
   "leonxlnx/cinetic": {
     "best_daily_gain": 1932,
@@ -238,15 +294,16 @@
     "stars": "13,635"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "best_daily_gain": 1255,
+    "best_daily_gain": 1267,
     "days": [
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "language": "Python",
-    "stars": "168,422"
+    "stars": "169,850"
   },
   "nvidia/garak": {
     "best_daily_gain": 1024,
@@ -264,12 +321,13 @@
     "best_daily_gain": 2976,
     "days": [
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
     "full_name": "NVIDIA/NOCA",
     "language": "Python",
-    "stars": "10,994"
+    "stars": "12,183"
   },
   "openhackai/openhack": {
     "best_daily_gain": 1189,
@@ -283,6 +341,26 @@
     "full_name": "openhackai/OpenHack",
     "language": "TypeScript",
     "stars": "5,705"
+  },
+  "pingdotgg/t3code": {
+    "best_daily_gain": 1050,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "full_name": "pingdotgg/t3code",
+    "language": "TypeScript",
+    "stars": "110,867"
+  },
+  "pydantic/monty": {
+    "best_daily_gain": 124,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "full_name": "pydantic/monty",
+    "language": "Rust",
+    "stars": "9,829"
   },
   "scenario-labs/skills": {
     "best_daily_gain": 102,
@@ -314,6 +392,26 @@
     "language": "Python",
     "stars": "12,897"
   },
+  "stablyai/orca": {
+    "best_daily_gain": 3015,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "full_name": "stablyai/orca",
+    "language": "TypeScript",
+    "stars": "210,585"
+  },
+  "thysrael/horizon": {
+    "best_daily_gain": 360,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "full_name": "Thysrael/Horizon",
+    "language": "Python",
+    "stars": "16,860"
+  },
   "twbs/bootstrap": {
     "best_daily_gain": 310,
     "days": [
@@ -335,6 +433,16 @@
     "full_name": "vitejs/vite",
     "language": "TypeScript",
     "stars": "85,018"
+  },
+  "x119/openihu": {
+    "best_daily_gain": 37,
+    "days": [
+      "2026-12-25"
+    ],
+    "description": "Take control of your Volvo.",
+    "full_name": "x119/OpenIHU",
+    "language": "Python",
+    "stars": "217"
   },
   "zhulinsen/daily_stock_analysis": {
     "best_daily_gain": 110,
