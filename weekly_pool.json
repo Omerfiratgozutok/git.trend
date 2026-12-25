@@ -1,4 +1,14 @@
 {
+  "0x0funky/agent-sprite-forge": {
+    "best_daily_gain": 127,
+    "days": [
+      "2026-12-26"
+    ],
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "full_name": "0x0funky/agent-sprite-forge",
+    "language": "Python",
+    "stars": "7,353"
+  },
   "1jehuang/jcode": {
     "best_daily_gain": 454,
     "days": [
@@ -33,16 +43,17 @@
     "stars": "23,289"
   },
   "alibaba/open-code-review": {
-    "best_daily_gain": 440,
+    "best_daily_gain": 455,
     "days": [
       "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
     "full_name": "alibaba/open-code-review",
     "language": "Go",
-    "stars": "60,807"
+    "stars": "61,229"
   },
   "anthropics/sandbox-runtime": {
     "best_daily_gain": 429,
@@ -74,15 +85,46 @@
     "language": "C",
     "stars": "25,023"
   },
-  "berriai/litellm": {
-    "best_daily_gain": 80,
+  "armanlife/arman-vpn-client": {
+    "best_daily_gain": 396,
     "days": [
-      "2026-12-25"
+      "2026-12-26"
+    ],
+    "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "full_name": "armanlife/arman-vpn-client",
+    "language": "Go",
+    "stars": "2,436"
+  },
+  "berriai/litellm": {
+    "best_daily_gain": 267,
+    "days": [
+      "2026-12-25",
+      "2026-12-26"
     ],
     "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
     "full_name": "BerriAI/litellm",
     "language": "Python",
-    "stars": "65,763"
+    "stars": "66,020"
+  },
+  "ccch1mneyyy/dsh-go": {
+    "best_daily_gain": 2386,
+    "days": [
+      "2026-12-26"
+    ],
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "language": "Dart",
+    "stars": "77,488"
+  },
+  "ccch1mneyyy/dsh-tui": {
+    "best_daily_gain": 55,
+    "days": [
+      "2026-12-26"
+    ],
+    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "full_name": "ccch1mneyyy/dsh-TUI",
+    "language": "TypeScript",
+    "stars": "9,628"
   },
   "debpalash/voicestudio": {
     "best_daily_gain": 1738,
@@ -143,15 +185,26 @@
     "language": "Rust",
     "stars": "14,105"
   },
-  "google-gemini/demolab": {
-    "best_daily_gain": 550,
+  "gamer92000/echo-dot-assist": {
+    "best_daily_gain": 293,
     "days": [
-      "2026-12-25"
+      "2026-12-26"
+    ],
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "full_name": "Gamer92000/echo-dot-assist",
+    "language": "C",
+    "stars": "3,708"
+  },
+  "google-gemini/demolab": {
+    "best_daily_gain": 882,
+    "days": [
+      "2026-12-25",
+      "2026-12-26"
     ],
     "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
     "full_name": "google-gemini/demolab",
     "language": "JavaScript",
-    "stars": "9,306"
+    "stars": "10,112"
   },
   "google-research/harness2": {
     "best_daily_gain": 839,
@@ -257,16 +310,17 @@
     "stars": "7,873"
   },
   "kalil0321/reverse-api-engineer": {
-    "best_daily_gain": 1391,
+    "best_daily_gain": 1522,
     "days": [
       "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "full_name": "kalil0321/reverse-api-engineer",
     "language": "Python",
-    "stars": "9,840"
+    "stars": "11,367"
   },
   "leonxlnx/cinetic": {
     "best_daily_gain": 1932,
@@ -293,17 +347,28 @@
     "language": "HTML",
     "stars": "13,635"
   },
+  "mlflow/mlflow": {
+    "best_daily_gain": 95,
+    "days": [
+      "2026-12-26"
+    ],
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "full_name": "mlflow/mlflow",
+    "language": "Python",
+    "stars": "30,274"
+  },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "best_daily_gain": 1267,
+    "best_daily_gain": 1963,
     "days": [
       "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "language": "Python",
-    "stars": "169,850"
+    "stars": "171,618"
   },
   "nvidia/garak": {
     "best_daily_gain": 1024,
@@ -343,24 +408,26 @@
     "stars": "5,705"
   },
   "pingdotgg/t3code": {
-    "best_daily_gain": 1050,
+    "best_daily_gain": 1283,
     "days": [
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
     "full_name": "pingdotgg/t3code",
     "language": "TypeScript",
-    "stars": "110,867"
+    "stars": "112,111"
   },
   "pydantic/monty": {
-    "best_daily_gain": 124,
+    "best_daily_gain": 281,
     "days": [
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "description": "A secure Python sandbox, written in Rust, for code written by AI.",
     "full_name": "pydantic/monty",
     "language": "Rust",
-    "stars": "9,829"
+    "stars": "10,176"
   },
   "scenario-labs/skills": {
     "best_daily_gain": 102,
@@ -402,15 +469,26 @@
     "language": "TypeScript",
     "stars": "210,585"
   },
-  "thysrael/horizon": {
-    "best_daily_gain": 360,
+  "thesysdev/openui": {
+    "best_daily_gain": 301,
     "days": [
-      "2026-12-25"
+      "2026-12-26"
+    ],
+    "description": "The Open Standard for Generative UI",
+    "full_name": "thesysdev/openui",
+    "language": "TypeScript",
+    "stars": "25,894"
+  },
+  "thysrael/horizon": {
+    "best_daily_gain": 1026,
+    "days": [
+      "2026-12-25",
+      "2026-12-26"
     ],
     "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
     "full_name": "Thysrael/Horizon",
     "language": "Python",
-    "stars": "16,860"
+    "stars": "17,899"
   },
   "twbs/bootstrap": {
     "best_daily_gain": 310,
