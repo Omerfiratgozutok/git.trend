@@ -1,13 +1,14 @@
 {
   "0x0funky/agent-sprite-forge": {
-    "best_daily_gain": 127,
+    "best_daily_gain": 519,
     "days": [
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "full_name": "0x0funky/agent-sprite-forge",
     "language": "Python",
-    "stars": "7,353"
+    "stars": "7,966"
   },
   "1jehuang/jcode": {
     "best_daily_gain": 454,
@@ -42,18 +43,39 @@
     "language": "TypeScript",
     "stars": "23,289"
   },
+  "agegr/pi-web": {
+    "best_daily_gain": 126,
+    "days": [
+      "2026-12-27"
+    ],
+    "description": "Web UI for the pi coding agent",
+    "full_name": "agegr/pi-web",
+    "language": "TypeScript",
+    "stars": "9,287"
+  },
   "alibaba/open-code-review": {
     "best_daily_gain": 455,
     "days": [
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
     "full_name": "alibaba/open-code-review",
     "language": "Go",
-    "stars": "61,229"
+    "stars": "61,840"
+  },
+  "anthropics/claude-code-action": {
+    "best_daily_gain": 251,
+    "days": [
+      "2026-12-27"
+    ],
+    "description": "",
+    "full_name": "anthropics/claude-code-action",
+    "language": "TypeScript",
+    "stars": "10,977"
   },
   "anthropics/sandbox-runtime": {
     "best_daily_gain": 429,
@@ -185,6 +207,16 @@
     "language": "Rust",
     "stars": "14,105"
   },
+  "future-agi/future-agi": {
+    "best_daily_gain": 698,
+    "days": [
+      "2026-12-27"
+    ],
+    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "full_name": "future-agi/future-agi",
+    "language": "Python",
+    "stars": "6,418"
+  },
   "gamer92000/echo-dot-assist": {
     "best_daily_gain": 293,
     "days": [
@@ -199,12 +231,13 @@
     "best_daily_gain": 882,
     "days": [
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
     "full_name": "google-gemini/demolab",
     "language": "JavaScript",
-    "stars": "10,112"
+    "stars": "10,723"
   },
   "google-research/harness2": {
     "best_daily_gain": 839,
@@ -230,6 +263,16 @@
     "full_name": "google/GNM",
     "language": "Python",
     "stars": "8,925"
+  },
+  "google/or-tools": {
+    "best_daily_gain": 247,
+    "days": [
+      "2026-12-27"
+    ],
+    "description": "Google's Operations Research tools:",
+    "full_name": "google/or-tools",
+    "language": "C++",
+    "stars": "15,220"
   },
   "google/skills": {
     "best_daily_gain": 430,
@@ -315,12 +358,13 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "full_name": "kalil0321/reverse-api-engineer",
     "language": "Python",
-    "stars": "11,367"
+    "stars": "12,740"
   },
   "leonxlnx/cinetic": {
     "best_daily_gain": 1932,
@@ -347,6 +391,16 @@
     "language": "HTML",
     "stars": "13,635"
   },
+  "meta/astryx": {
+    "best_daily_gain": 230,
+    "days": [
+      "2026-12-27"
+    ],
+    "description": "An open source design system that's fully customizable and agent ready",
+    "full_name": "meta/astryx",
+    "language": "TypeScript",
+    "stars": "37,796"
+  },
   "mlflow/mlflow": {
     "best_daily_gain": 95,
     "days": [
@@ -363,12 +417,13 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "language": "Python",
-    "stars": "171,618"
+    "stars": "172,877"
   },
   "nvidia/garak": {
     "best_daily_gain": 1024,
@@ -393,6 +448,16 @@
     "full_name": "NVIDIA/NOCA",
     "language": "Python",
     "stars": "12,183"
+  },
+  "opendatalab/mineru": {
+    "best_daily_gain": 51,
+    "days": [
+      "2026-12-27"
+    ],
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "full_name": "opendatalab/MinerU",
+    "language": "Python",
+    "stars": "86,212"
   },
   "openhackai/openhack": {
     "best_daily_gain": 1189,
@@ -429,6 +494,16 @@
     "language": "Rust",
     "stars": "10,176"
   },
+  "rxinnotrstar/rxinns-video-museum": {
+    "best_daily_gain": 851,
+    "days": [
+      "2026-12-27"
+    ],
+    "description": "收录某些奇怪的视频。",
+    "full_name": "RxinnotRstar/Rxinns-video-museum",
+    "language": "JavaScript",
+    "stars": "6,286"
+  },
   "scenario-labs/skills": {
     "best_daily_gain": 102,
     "days": [
@@ -438,6 +513,16 @@
     "full_name": "scenario-labs/skills",
     "language": "Python",
     "stars": "5,607"
+  },
+  "sergebulaev/linkedin-skills": {
+    "best_daily_gain": 214,
+    "days": [
+      "2026-12-27"
+    ],
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "full_name": "sergebulaev/linkedin-skills",
+    "language": "Python",
+    "stars": "7,198"
   },
   "sickn33/agentic-awesome-skills": {
     "best_daily_gain": 613,
@@ -470,25 +555,27 @@
     "stars": "210,585"
   },
   "thesysdev/openui": {
-    "best_daily_gain": 301,
+    "best_daily_gain": 910,
     "days": [
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "description": "The Open Standard for Generative UI",
     "full_name": "thesysdev/openui",
     "language": "TypeScript",
-    "stars": "25,894"
+    "stars": "26,711"
   },
   "thysrael/horizon": {
-    "best_daily_gain": 1026,
+    "best_daily_gain": 1295,
     "days": [
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
     "full_name": "Thysrael/Horizon",
     "language": "Python",
-    "stars": "17,899"
+    "stars": "19,469"
   },
   "twbs/bootstrap": {
     "best_daily_gain": 310,
