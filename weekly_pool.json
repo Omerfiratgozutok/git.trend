@@ -1,14 +1,15 @@
 {
   "0x0funky/agent-sprite-forge": {
-    "best_daily_gain": 1490,
+    "best_daily_gain": 2028,
     "days": [
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "full_name": "0x0funky/agent-sprite-forge",
     "language": "Python",
-    "stars": "10,586"
+    "stars": "12,847"
   },
   "agegr/pi-web": {
     "best_daily_gain": 196,
@@ -21,14 +22,15 @@
     "stars": "9,491"
   },
   "bittersecurity/decepticon": {
-    "best_daily_gain": 1547,
+    "best_daily_gain": 2514,
     "days": [
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "description": "Autonomous Hacking Agent for Red Team",
     "full_name": "BitterSecurity/Decepticon",
     "language": "Python",
-    "stars": "27,915"
+    "stars": "30,174"
   },
   "google-gemini/demolab": {
     "best_daily_gain": 505,
@@ -54,12 +56,23 @@
   "heyputer/everything": {
     "best_daily_gain": 1465,
     "days": [
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-30"
     ],
     "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
     "full_name": "HeyPuter/everything",
     "language": "JavaScript",
-    "stars": "14,185"
+    "stars": "17,270"
+  },
+  "infiniflow/ragflow": {
+    "best_daily_gain": 273,
+    "days": [
+      "2026-12-30"
+    ],
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "full_name": "infiniflow/ragflow",
+    "language": "Go",
+    "stars": "96,608"
   },
   "lusor-ai/lusor": {
     "best_daily_gain": 922,
@@ -71,6 +84,26 @@
     "full_name": "lusor-ai/lusor",
     "language": "TypeScript",
     "stars": "2,515"
+  },
+  "mattpocock/skills": {
+    "best_daily_gain": 1073,
+    "days": [
+      "2026-12-30"
+    ],
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "full_name": "mattpocock/skills",
+    "language": "Shell",
+    "stars": "360,650"
+  },
+  "nousresearch/hermes-agent": {
+    "best_daily_gain": 365,
+    "days": [
+      "2026-12-30"
+    ],
+    "description": "The agent that grows with you",
+    "full_name": "NousResearch/hermes-agent",
+    "language": "Python",
+    "stars": "277,436"
   },
   "nvidia/warp": {
     "best_daily_gain": 680,
@@ -108,12 +141,23 @@
     "best_daily_gain": 2228,
     "days": [
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "full_name": "Panniantong/Agent-Reach",
     "language": "Python",
-    "stars": "128,510"
+    "stars": "130,125"
+  },
+  "pbakaus/impeccable": {
+    "best_daily_gain": 528,
+    "days": [
+      "2026-12-30"
+    ],
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "full_name": "pbakaus/impeccable",
+    "language": "Rust",
+    "stars": "132,903"
   },
   "sergebulaev/linkedin-skills": {
     "best_daily_gain": 911,
@@ -126,26 +170,38 @@
     "language": "Python",
     "stars": "8,847"
   },
-  "thisnick/agent-wechat": {
-    "best_daily_gain": 873,
+  "shinyobjectz/raea": {
+    "best_daily_gain": 222,
     "days": [
-      "2026-12-29"
+      "2026-12-30"
+    ],
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "full_name": "shinyobjectz/raea",
+    "language": "TypeScript",
+    "stars": "7,625"
+  },
+  "thisnick/agent-wechat": {
+    "best_daily_gain": 1875,
+    "days": [
+      "2026-12-29",
+      "2026-12-30"
     ],
     "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
     "full_name": "thisnick/agent-wechat",
     "language": "Rust",
-    "stars": "3,398"
+    "stars": "5,067"
   },
   "thysrael/horizon": {
     "best_daily_gain": 1851,
     "days": [
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
     "full_name": "Thysrael/Horizon",
     "language": "Python",
-    "stars": "22,528"
+    "stars": "23,676"
   },
   "yushui2022/moltskin-browser": {
     "best_daily_gain": 532,
