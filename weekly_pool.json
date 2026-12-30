@@ -1,15 +1,16 @@
 {
   "0x0funky/agent-sprite-forge": {
-    "best_daily_gain": 2028,
+    "best_daily_gain": 2252,
     "days": [
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "full_name": "0x0funky/agent-sprite-forge",
     "language": "Python",
-    "stars": "12,847"
+    "stars": "14,732"
   },
   "agegr/pi-web": {
     "best_daily_gain": 196,
@@ -25,12 +26,43 @@
     "best_daily_gain": 2514,
     "days": [
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "description": "Autonomous Hacking Agent for Red Team",
     "full_name": "BitterSecurity/Decepticon",
     "language": "Python",
-    "stars": "30,174"
+    "stars": "32,043"
+  },
+  "coreyhaines31/marketingskills": {
+    "best_daily_gain": 409,
+    "days": [
+      "2026-12-31"
+    ],
+    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "full_name": "coreyhaines31/marketingskills",
+    "language": "JavaScript",
+    "stars": "69,903"
+  },
+  "cursor/plugins": {
+    "best_daily_gain": 2631,
+    "days": [
+      "2026-12-31"
+    ],
+    "description": "Cursor plugin specification and official plugins",
+    "full_name": "cursor/plugins",
+    "language": "TypeScript",
+    "stars": "32,607"
+  },
+  "firecrawl/firecrawl": {
+    "best_daily_gain": 504,
+    "days": [
+      "2026-12-31"
+    ],
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "full_name": "firecrawl/firecrawl",
+    "language": "TypeScript",
+    "stars": "226,362"
   },
   "google-gemini/demolab": {
     "best_daily_gain": 505,
@@ -65,14 +97,15 @@
     "stars": "17,270"
   },
   "infiniflow/ragflow": {
-    "best_daily_gain": 273,
+    "best_daily_gain": 626,
     "days": [
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
     "full_name": "infiniflow/ragflow",
     "language": "Go",
-    "stars": "96,608"
+    "stars": "97,194"
   },
   "lusor-ai/lusor": {
     "best_daily_gain": 922,
@@ -86,24 +119,26 @@
     "stars": "2,515"
   },
   "mattpocock/skills": {
-    "best_daily_gain": 1073,
+    "best_daily_gain": 1703,
     "days": [
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "full_name": "mattpocock/skills",
     "language": "Shell",
-    "stars": "360,650"
+    "stars": "362,349"
   },
   "nousresearch/hermes-agent": {
-    "best_daily_gain": 365,
+    "best_daily_gain": 779,
     "days": [
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "description": "The agent that grows with you",
     "full_name": "NousResearch/hermes-agent",
     "language": "Python",
-    "stars": "277,436"
+    "stars": "278,198"
   },
   "nvidia/warp": {
     "best_daily_gain": 680,
@@ -116,6 +151,16 @@
     "language": "Python",
     "stars": "8,633"
   },
+  "obra/superpowers": {
+    "best_daily_gain": 580,
+    "days": [
+      "2026-12-31"
+    ],
+    "description": "An agentic skills framework & software development methodology that works.",
+    "full_name": "obra/superpowers",
+    "language": "Shell",
+    "stars": "346,101"
+  },
   "openai/whisper": {
     "best_daily_gain": 249,
     "days": [
@@ -126,16 +171,27 @@
     "language": "Python",
     "stars": "116,226"
   },
+  "openbmb/voxcpm": {
+    "best_daily_gain": 487,
+    "days": [
+      "2026-12-31"
+    ],
+    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "full_name": "OpenBMB/VoxCPM",
+    "language": "Python",
+    "stars": "46,669"
+  },
   "opendatalab/mineru": {
     "best_daily_gain": 1076,
     "days": [
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-31"
     ],
     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
     "full_name": "opendatalab/MinerU",
     "language": "Python",
-    "stars": "88,207"
+    "stars": "89,685"
   },
   "panniantong/agent-reach": {
     "best_daily_gain": 2228,
@@ -150,14 +206,25 @@
     "stars": "130,125"
   },
   "pbakaus/impeccable": {
-    "best_daily_gain": 528,
+    "best_daily_gain": 1077,
     "days": [
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
     "full_name": "pbakaus/impeccable",
     "language": "Rust",
-    "stars": "132,903"
+    "stars": "133,972"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "best_daily_gain": 1217,
+    "days": [
+      "2026-12-31"
+    ],
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "full_name": "physicsdolphin/nv-uefi-unlocker",
+    "language": "Rust",
+    "stars": "5,812"
   },
   "sergebulaev/linkedin-skills": {
     "best_daily_gain": 911,
@@ -184,12 +251,13 @@
     "best_daily_gain": 1875,
     "days": [
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
-    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "description": "Paused. Updates: thisnick.me/updates",
     "full_name": "thisnick/agent-wechat",
-    "language": "Rust",
-    "stars": "5,067"
+    "language": "HTML",
+    "stars": "5,774"
   },
   "thysrael/horizon": {
     "best_daily_gain": 1851,
@@ -203,15 +271,26 @@
     "language": "Python",
     "stars": "23,676"
   },
+  "togg53192-cmd/jailbreaks": {
+    "best_daily_gain": 1158,
+    "days": [
+      "2026-12-31"
+    ],
+    "description": "LIST OF ALL MY JAILBREAKS",
+    "full_name": "togg53192-cmd/jailbreaks",
+    "language": "-",
+    "stars": "32,908"
+  },
   "yushui2022/moltskin-browser": {
-    "best_daily_gain": 532,
+    "best_daily_gain": 600,
     "days": [
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-31"
     ],
     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
     "full_name": "yushui2022/Moltskin-Browser",
     "language": "Python",
-    "stars": "1,626"
+    "stars": "2,797"
   }
 }
