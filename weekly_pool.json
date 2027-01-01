@@ -5,12 +5,13 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "full_name": "0x0funky/agent-sprite-forge",
     "language": "Python",
-    "stars": "14,732"
+    "stars": "15,982"
   },
   "agegr/pi-web": {
     "best_daily_gain": 196,
@@ -34,6 +35,16 @@
     "language": "Python",
     "stars": "32,043"
   },
+  "bytedance/deer-flow": {
+    "best_daily_gain": 376,
+    "days": [
+      "2027-01-01"
+    ],
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "full_name": "bytedance/deer-flow",
+    "language": "Python",
+    "stars": "88,307"
+  },
   "coreyhaines31/marketingskills": {
     "best_daily_gain": 409,
     "days": [
@@ -55,14 +66,15 @@
     "stars": "32,607"
   },
   "firecrawl/firecrawl": {
-    "best_daily_gain": 504,
+    "best_daily_gain": 1189,
     "days": [
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "full_name": "firecrawl/firecrawl",
     "language": "TypeScript",
-    "stars": "226,362"
+    "stars": "227,400"
   },
   "google-gemini/demolab": {
     "best_daily_gain": 505,
@@ -84,6 +96,16 @@
     "full_name": "google/or-tools",
     "language": "C++",
     "stars": "16,469"
+  },
+  "hatchet-dev/hatchet": {
+    "best_daily_gain": 35,
+    "days": [
+      "2027-01-01"
+    ],
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "full_name": "hatchet-dev/hatchet",
+    "language": "Go",
+    "stars": "8,782"
   },
   "heyputer/everything": {
     "best_daily_gain": 1465,
@@ -107,6 +129,16 @@
     "language": "Go",
     "stars": "97,194"
   },
+  "keygraphhq/shannon": {
+    "best_daily_gain": 207,
+    "days": [
+      "2027-01-01"
+    ],
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "full_name": "KeygraphHQ/shannon",
+    "language": "TypeScript",
+    "stars": "56,018"
+  },
   "lusor-ai/lusor": {
     "best_daily_gain": 922,
     "days": [
@@ -122,12 +154,13 @@
     "best_daily_gain": 1703,
     "days": [
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "full_name": "mattpocock/skills",
     "language": "Shell",
-    "stars": "362,349"
+    "stars": "363,634"
   },
   "nousresearch/hermes-agent": {
     "best_daily_gain": 779,
@@ -171,6 +204,16 @@
     "language": "Python",
     "stars": "116,226"
   },
+  "openbmb/minicpm-o": {
+    "best_daily_gain": 213,
+    "days": [
+      "2027-01-01"
+    ],
+    "description": "See, listen, and speak while thinking and acting.",
+    "full_name": "OpenBMB/MiniCPM-o",
+    "language": "Python",
+    "stars": "28,060"
+  },
   "openbmb/voxcpm": {
     "best_daily_gain": 487,
     "days": [
@@ -186,12 +229,13 @@
     "days": [
       "2026-12-28",
       "2026-12-29",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
     "full_name": "opendatalab/MinerU",
     "language": "Python",
-    "stars": "89,685"
+    "stars": "90,612"
   },
   "panniantong/agent-reach": {
     "best_daily_gain": 2228,
@@ -217,14 +261,15 @@
     "stars": "133,972"
   },
   "physicsdolphin/nv-uefi-unlocker": {
-    "best_daily_gain": 1217,
+    "best_daily_gain": 1774,
     "days": [
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
     "full_name": "physicsdolphin/nv-uefi-unlocker",
     "language": "Rust",
-    "stars": "5,812"
+    "stars": "7,836"
   },
   "sergebulaev/linkedin-skills": {
     "best_daily_gain": 911,
@@ -238,14 +283,25 @@
     "stars": "8,847"
   },
   "shinyobjectz/raea": {
-    "best_daily_gain": 222,
+    "best_daily_gain": 318,
     "days": [
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
-    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
     "full_name": "shinyobjectz/raea",
     "language": "TypeScript",
-    "stars": "7,625"
+    "stars": "9,611"
+  },
+  "soxoj/maigret": {
+    "best_daily_gain": 152,
+    "days": [
+      "2027-01-01"
+    ],
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "full_name": "soxoj/maigret",
+    "language": "Python",
+    "stars": "42,976"
   },
   "thisnick/agent-wechat": {
     "best_daily_gain": 1875,
