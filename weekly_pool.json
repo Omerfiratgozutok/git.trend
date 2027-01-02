@@ -23,6 +23,16 @@
     "language": "TypeScript",
     "stars": "9,491"
   },
+  "alexsjones/llmfit": {
+    "best_daily_gain": 45,
+    "days": [
+      "2027-01-02"
+    ],
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "full_name": "AlexsJones/llmfit",
+    "language": "Rust",
+    "stars": "42,501"
+  },
   "bittersecurity/decepticon": {
     "best_daily_gain": 2514,
     "days": [
@@ -65,16 +75,27 @@
     "language": "TypeScript",
     "stars": "32,607"
   },
+  "davidhdev/react-bits": {
+    "best_daily_gain": 397,
+    "days": [
+      "2027-01-02"
+    ],
+    "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "full_name": "DavidHDev/react-bits",
+    "language": "JavaScript",
+    "stars": "56,750"
+  },
   "firecrawl/firecrawl": {
     "best_daily_gain": 1189,
     "days": [
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "full_name": "firecrawl/firecrawl",
     "language": "TypeScript",
-    "stars": "227,400"
+    "stars": "228,400"
   },
   "google-gemini/demolab": {
     "best_daily_gain": 505,
@@ -97,15 +118,26 @@
     "language": "C++",
     "stars": "16,469"
   },
-  "hatchet-dev/hatchet": {
-    "best_daily_gain": 35,
+  "google/osv-scanner": {
+    "best_daily_gain": 144,
     "days": [
-      "2027-01-01"
+      "2027-01-02"
+    ],
+    "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+    "full_name": "google/osv-scanner",
+    "language": "Go",
+    "stars": "12,664"
+  },
+  "hatchet-dev/hatchet": {
+    "best_daily_gain": 309,
+    "days": [
+      "2027-01-01",
+      "2027-01-02"
     ],
     "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
     "full_name": "hatchet-dev/hatchet",
     "language": "Go",
-    "stars": "8,782"
+    "stars": "9,158"
   },
   "heyputer/everything": {
     "best_daily_gain": 1465,
@@ -117,6 +149,16 @@
     "full_name": "HeyPuter/everything",
     "language": "JavaScript",
     "stars": "17,270"
+  },
+  "huggingface/speech-to-speech": {
+    "best_daily_gain": 195,
+    "days": [
+      "2027-01-02"
+    ],
+    "description": "Build voice agents with open-source models",
+    "full_name": "huggingface/speech-to-speech",
+    "language": "Python",
+    "stars": "14,783"
   },
   "infiniflow/ragflow": {
     "best_daily_gain": 626,
@@ -130,14 +172,25 @@
     "stars": "97,194"
   },
   "keygraphhq/shannon": {
-    "best_daily_gain": 207,
+    "best_daily_gain": 444,
     "days": [
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "full_name": "KeygraphHQ/shannon",
     "language": "TypeScript",
-    "stars": "56,018"
+    "stars": "56,494"
+  },
+  "ladybirdbrowser/ladybird": {
+    "best_daily_gain": 161,
+    "days": [
+      "2027-01-02"
+    ],
+    "description": "Truly independent web browser",
+    "full_name": "LadybirdBrowser/ladybird",
+    "language": "Rust",
+    "stars": "73,645"
   },
   "lusor-ai/lusor": {
     "best_daily_gain": 922,
@@ -155,12 +208,13 @@
     "days": [
       "2026-12-30",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "full_name": "mattpocock/skills",
     "language": "Shell",
-    "stars": "363,634"
+    "stars": "364,913"
   },
   "nousresearch/hermes-agent": {
     "best_daily_gain": 779,
@@ -172,6 +226,16 @@
     "full_name": "NousResearch/hermes-agent",
     "language": "Python",
     "stars": "278,198"
+  },
+  "nvidia/skillevaluator": {
+    "best_daily_gain": 177,
+    "days": [
+      "2027-01-02"
+    ],
+    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "full_name": "NVIDIA/SkillEvaluator",
+    "language": "Python",
+    "stars": "5,926"
   },
   "nvidia/warp": {
     "best_daily_gain": 680,
@@ -205,14 +269,15 @@
     "stars": "116,226"
   },
   "openbmb/minicpm-o": {
-    "best_daily_gain": 213,
+    "best_daily_gain": 362,
     "days": [
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "description": "See, listen, and speak while thinking and acting.",
     "full_name": "OpenBMB/MiniCPM-o",
     "language": "Python",
-    "stars": "28,060"
+    "stars": "28,393"
   },
   "openbmb/voxcpm": {
     "best_daily_gain": 487,
@@ -264,12 +329,13 @@
     "best_daily_gain": 1774,
     "days": [
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
     "full_name": "physicsdolphin/nv-uefi-unlocker",
     "language": "Rust",
-    "stars": "7,836"
+    "stars": "9,679"
   },
   "sergebulaev/linkedin-skills": {
     "best_daily_gain": 911,
@@ -294,14 +360,25 @@
     "stars": "9,611"
   },
   "soxoj/maigret": {
-    "best_daily_gain": 152,
+    "best_daily_gain": 684,
     "days": [
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
     "full_name": "soxoj/maigret",
     "language": "Python",
-    "stars": "42,976"
+    "stars": "43,808"
+  },
+  "t8y2/motty": {
+    "best_daily_gain": 124,
+    "days": [
+      "2027-01-02"
+    ],
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "full_name": "t8y2/motty",
+    "language": "Go",
+    "stars": "6,951"
   },
   "thisnick/agent-wechat": {
     "best_daily_gain": 1875,
@@ -336,6 +413,16 @@
     "full_name": "togg53192-cmd/jailbreaks",
     "language": "-",
     "stars": "32,908"
+  },
+  "unslothai/unsloth": {
+    "best_daily_gain": 200,
+    "days": [
+      "2027-01-02"
+    ],
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "full_name": "unslothai/unsloth",
+    "language": "Python",
+    "stars": "86,624"
   },
   "yushui2022/moltskin-browser": {
     "best_daily_gain": 600,
